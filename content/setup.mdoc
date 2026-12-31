@@ -1,0 +1,43 @@
+---
+title: Setting up Carapace
+description: First impressions of setting up a Carapace site, what was unclear in the instructions, and what would fix it.
+shape: article
+---
+
+# Setting up Carapace
+
+## First impressions
+
+The start is good. The live site was up in under a minute of Cloudflare's time, and the starter has few files. One table says who owns each file and what happens if you change it.
+
+Then the reading begins. The rules, the guides and the block pages come to about 17,800 words. No one job needs all of them, and the guides do say which to read. The build guide alone points to seven more.
+
+## What was unclear
+
+{% steps %}
+1. **The starting message is easy to send unfinished.** It ends with "My site is for: …" and waits for you. The request for this very site came in with that line blank.
+1. **The branch rule clashes with common tools.** The rules say no slash in a branch name. This agent's tool assigns a name with a slash, and the guides don't say what to do.
+1. **The rules undersell the check.** They say it can't see placeholder links or headings out of order. It warns about both.
+1. **Two guides disagree.** The theme guide says not to style Carapace's own `.card`. The motion guide's example does exactly that.
+1. **The video list is not explained.** The guide says an address must be on your approved list. YouTube and Vimeo work without one.
+1. **"30 blocks and nothing else" is not quite so.** Another guide explains how to add your own.
+{% /steps %}
+
+## What got in the way
+
+- **A tidy-up counts as an error.** When a page only needs reformatting, the check stops there and holds back its findings on the built site.
+- **The preview may be out of reach.** The guide asks the agent to look at the preview. This agent's network blocks that address, so it looked at a local copy.
+- **The comparison with the live version failed.** One check compares your change with the main branch. It broke here because the site and the computer's temporary folder were in different places. Moving the temporary folder fixed it.
+- **Cloudflare builds the site twice** for each deploy: once by its own setting and once by the site's. It costs about a second here and more on a big site.
+- **The install reports three high-severity warnings.** They are in the publishing tool, not in the site. The guide says so in spirit, but blames the wrong package.
+
+## What to fix first
+
+{% steps %}
+1. Fix the comparison with the main branch, which is the safety net for every change to code.
+1. Make a button or link that goes nowhere an error.
+1. Correct the contradictions above.
+1. Add a one-page quick start for agents, and leave the rest as reference.
+1. Add a feed for collections, and links between languages.
+1. Let the check carry on past a page that only needs tidying.
+{% /steps %}

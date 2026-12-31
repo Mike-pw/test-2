@@ -1,10 +1,81 @@
 ---
-title: Your site is live
-description: A new Carapace site, already on the internet. Tell an AI agent what it is for and it builds your pages.
+title: Carapace, tested by the agent that has to use it
+description: An AI agent built a site with Carapace, broke it on purpose 25 ways, and wrote down what held and what did not.
+shape: landing
 ---
 
-# Your site is live
+{% hero %}
+# A strict framework that earns its rules
 
-This is a placeholder page. Your site is already on the internet, and every change you approve goes live automatically.
+An AI agent read every guide, built this site, and then broke a copy of it on purpose. Carapace is very good at stopping a bad page. It is less good at being quick to learn, and it leaves out things many marketing sites need.
 
-The next step is to tell an AI agent what your site is for. It will ask a few questions and build your pages.
+{% stack direction="row" gap="sm" %}
+{% button href="/can-do/" label="See what it can do" /%}
+
+{% button href="/cannot-do/" label="See the limits" tone="plain" /%}
+{% /stack %}
+{% /hero %}
+
+{% section tone="dark" width="full" %}
+## Twenty-five mistakes, made on purpose
+
+{% grid columns=3 %}
+{% stat value="14" label="stopped with an error and a fix" /%}
+
+{% stat value="8" label="let through with a warning" /%}
+
+{% stat value="3" label="missed: no error, no warning" /%}
+{% /grid %}
+
+The three it missed were a link to a website that doesn't exist, filler text beside a made-up customer quote, and a sum that divides by zero. [How the test was done](/can-do/#what-the-check-catches).
+{% /section %}
+
+{% section width="full" %}
+## The short version
+
+{% grid columns=2 %}
+{% card border="top" %}
+### Liked
+
+- Errors name the file, the line and the fix.
+- The check opens every page in a real browser, on a phone and a computer, in light and dark.
+- Pages are light. A plain page sends no script.
+- Search data, share pictures and a sitemap are written for you.
+{% /card %}
+
+{% card border="top" %}
+### Disliked
+
+- About 17,800 words of instructions.
+- The rules contradict each other in places.
+- No blog feed, no second language, no file upload.
+- The preview is on an address many cloud agents can't open.
+{% /card %}
+{% /grid %}
+{% /section %}
+
+{% section tone="soft" width="full" %}
+## Who it suits
+
+{% grid columns=2 %}
+{% card %}
+### A good fit
+
+A small business, a portfolio, an event or a club. Someone who wants an AI agent to do the work, and wants to be sure it can't wreck the site.
+{% /card %}
+
+{% card %}
+### A poor fit
+
+A shop with a cart, a site in several languages, or a marketing team that relies on Google Analytics, chat widgets and A/B tests.
+{% /card %}
+{% /grid %}
+{% /section %}
+
+{% section tone="solid" width="full" align="center" %}
+## See the blocks at work
+
+Everything on the demos page is content. None of it needed code.
+
+{% button href="/demos/" label="Try the demos" tone="plain" /%}
+{% /section %}
