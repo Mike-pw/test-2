@@ -1,0 +1,24 @@
+/* The "build your site" box. It goes when content/site.json says "setup": false. */
+.setup {
+  margin-top: 2.5rem;
+  padding: 0.5rem 1.5rem 1.25rem;
+  background: var(--paper-2);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.setup h2 {
+  margin-top: 1rem;
+}
+.setup-message {
+  white-space: pre-wrap;
+}
+.setup-ideas {
+  margin: 0 0 1.1em;
+  padding-inline-start: 1.2rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+.setup-small {
+  font-size: 0.9rem;
+  color: var(--muted);
+}

@@ -1,0 +1,8 @@
+/*
+ * CSS rules of the site's own. This file loads last, after Carapace's stylesheet and theme.css, and an
+ * update never replaces it. A change here waits for the owner's OK, since a rule can hide or move
+ * anything on a page. Colours, fonts and sizes are named values, and they go in theme.css.
+ *
+ * Give a block a name and style the name: {% section .intro %} is .intro here.
+ * Read colours and sizes from the names, such as var(--accent), so a rule follows light and dark.
+ */
