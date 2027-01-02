@@ -1,5 +1,13 @@
 {
-  "name": "My new site",
-  "setup": true,
-  "nav": [{ "label": "Home", "href": "/" }]
+  "name": "Carapace, tested",
+  "setup": false,
+  "url": "https://test-2.mknoel88.workers.dev",
+  "nav": [
+    { "label": "Verdict", "href": "/" },
+    { "label": "Can do", "href": "/can-do/" },
+    { "label": "Can't do", "href": "/cannot-do/" },
+    { "label": "Setup", "href": "/setup/" },
+    { "label": "Demos", "href": "/demos/" }
+  ],
+  "footer": "A hands-on test of Carapace 0.2.0-beta.15, run by an AI agent on 31 December 2026."
 }

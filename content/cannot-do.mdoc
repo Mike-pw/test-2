@@ -1,0 +1,54 @@
+---
+title: What Carapace can't do
+description: The limits found while testing Carapace, sorted by how much each one matters to a marketing site.
+shape: article
+---
+
+# What Carapace can't do
+
+Some of these are choices, made for safety. Others are gaps. Both matter if you need the thing.
+
+## Choices that will rule it out for some
+
+- **Outside scripts.** Google Analytics, chat widgets, booking pop-ups and A/B testing tools are refused. Cloudflare's visitor count is the only one offered.
+- **Anything that needs a server.** No accounts, no cart, no pages that differ by visitor.
+- **An editing screen.** Changes go through an AI agent or a file. Someone who only wants to fix a typo has no simple way in.
+
+Links out still work, so a checkout or a booking page on another site is fine. A page from another site, such as a booking calendar, can be shown inside yours once its address is on an approved list.
+
+## Gaps
+
+- **No feed for a blog.** Readers and newsletter tools can't follow it by RSS.
+- **No pages for tags.** A post can have tags, but they are only words on its card.
+- **One language.** The site has a single language setting, with nothing to link a page to its translation.
+- **No search across the site.** A list can have a search box, and it covers only that list.
+- **No file upload** in a form. The field types stop at text, choices, numbers and dates.
+- **No currency format** in a calculator. A result is a plain number or a percentage.
+
+## Small faults
+
+{% details
+   summary="On a phone, the contents list comes before the page's title" %}
+Long pages like this one open with a box of links. The title should come first.
+{% /details %}
+
+{% details
+   summary="A band of colour at the end leaves a gap above the footer" %}
+The [home page](/) shows it: an empty strip sits between the bright band and the footer.
+{% /details %}
+
+{% details summary="A blog post is labelled a website when it is shared" %}
+The data for search engines says "article". The tag that social networks read says "website". The two should agree.
+{% /details %}
+
+{% details summary="A post's author never reaches search engines" %}
+The author shows on the card. The article data leaves it out.
+{% /details %}
+
+{% details summary="Every page lists the fingerprint of every script" %}
+The security policy on a plain blog post listed 11 scripts, though the page used none of them. It is harmless, and looser than it needs to be.
+{% /details %}
+
+{% details summary="Outside links are never tested" %}
+A link to a website that doesn't exist passes in silence. A warning would be enough.
+{% /details %}

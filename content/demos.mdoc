@@ -1,0 +1,101 @@
+---
+title: Carapace demos
+description: Working examples of Carapace's interactive blocks, a sum, tabs, a search box and more, made with no code.
+shape: landing
+---
+
+# Demos
+
+Each of these is written in a page like any other text.
+
+{% section tone="soft" width="full" %}
+## A sum that updates as you type
+
+How long would the full check take on your site? The rate comes from one run: 302 pages in 37 seconds.
+
+{% input
+   name="pages"
+   label="Pages on your site"
+   type="range"
+   value=50
+   min=5
+   max=1000
+   step=5 /%}
+
+{% calc name="secs" formula="round(pages * 37 / 302)" /%}
+
+{% output value="pages" /%} pages would take about {% output value="secs" /%} seconds. This is a rough guide.
+
+{% callout visible="pages > 500" type="warning" %}
+That is past the biggest site tested here, so the estimate is a guess.
+{% /callout %}
+{% /section %}
+
+{% section width="full" %}
+## Tabs
+
+{% tab label="Pages" %}
+Text, pictures and blocks. Goes live once you merge.
+{% /tab %}
+
+{% tab label="Theme" %}
+Colours, fonts and sizes. Also goes live once you merge.
+{% /tab %}
+
+{% tab label="Code" %}
+CSS rules, forms and your own blocks. Waits for your approval first.
+{% /tab %}
+{% /section %}
+
+{% section tone="soft" width="full" %}
+## A search box over a list
+
+{% grid columns=3 filter="Search the features" %}
+{% card %}
+### Forms
+
+Sent to a service you choose.
+{% /card %}
+
+{% card %}
+### Collections
+
+One file for each recipe, event or post.
+{% /card %}
+
+{% card %}
+### Redirects
+
+Old addresses keep working when a page moves.
+{% /card %}
+
+{% card %}
+### Notices
+
+One line across the top of every page.
+{% /card %}
+
+{% card %}
+### Share pictures
+
+Drawn for every page from its title.
+{% /card %}
+
+{% card %}
+### Dark mode
+
+Follows the visitor's device.
+{% /card %}
+{% /grid %}
+{% /section %}
+
+{% section width="full" %}
+## A timeline
+
+{% timeline %}
+- **Read** Every guide, before writing a page.
+- **Break** A copy of the site, 25 ways.
+- **Build** These five pages.
+- **Look** On a phone and a computer, in light and dark.
+{% /timeline %}
+{% /section %}

@@ -1,0 +1,75 @@
+---
+title: What Carapace can do
+description: What worked in testing, from the 30 building blocks to the check that catches mistakes, with the numbers measured.
+shape: article
+---
+
+# What Carapace can do
+
+The results below come from running it, not from a feature list. The version was 0.2.0-beta.15.
+
+## Building pages
+
+There are 30 blocks. They cover most of a marketing site: heroes, bands of colour, cards, prices, quotes, people, timelines, tabs, galleries, tables and questions that open.
+
+These also worked when tried:
+
+- **A blog.** Three posts, split over two pages, with dates and authors. It took one settings entry and one file for each post.
+- **A contact form**, sent to a form service you choose. The form built and passed the check. No message was sent.
+- **A calculator**, with no code. There is one on the [demos page](/demos/).
+- **A block of your own**, with its own script. The build added it to the page's security policy by itself.
+- **A new look.** This site's colours, font, corners and spacing are all named values in one file.
+
+## What the check catches
+
+Twenty-five mistakes were made in a copy of the site, one at a time.
+
+{% table %}
+- What happened
+- Mistakes
+---
+- **Stopped, 14**
+- Unknown block, wrong option, wrong number format, broken link inside the site, two main headings, missing picture, unreadable theme colour, misspelt colour name, a rule in the theme file, unreadable text from custom CSS, CSS that hides the page, a Google font, an inline style, Google Analytics
+---
+- **Warned, 8**
+- Placeholder link, placeholder button, raw HTML, skipped heading level, "click here", a page that scrolls sideways, a page nobody links to, an 18 MB photo
+---
+- **Missed, 3**
+- A link to a website that doesn't exist, filler text with an invented quote, a sum that divides by zero
+{% /table %}
+
+A warning doesn't stop a merge. So a button that goes nowhere can still go live, although the rules forbid it.
+
+## Speed
+
+{% table %}
+- What was timed
+- Result
+---
+- Installing the packages
+- 12 seconds, 657 MB on disk
+---
+- Checking the starter site
+- 3.8 seconds
+---
+- Building 302 pages
+- 5.0 seconds
+---
+- Checking 302 pages without a browser
+- 5.4 seconds
+---
+- Checking 302 pages with a browser
+- 37 seconds
+{% /table %}
+
+Each was timed once, on one cloud machine with four processors. Yours will differ.
+
+## Weight
+
+The stylesheet is 44 KB, or 10 KB compressed. The starter's home page is 1.6 KB compressed. A page with no interactive block sends no script.
+
+Every page carries the styles for all 30 blocks, whether it uses them or not. At 10 KB that is a fair trade.
+
+## Written for you
+
+Each build makes a sitemap, a share picture for every page, a plain-text copy of every page for AI tools, security headers and the data search engines read. A blog post was marked up as an article, with its trail of parent pages, and nobody asked.
